@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Bacha 🌙🤍</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+* { box-sizing:border-box; font-family:'Segoe UI', system-ui, sans-serif; margin:0; padding:0; }
+body { background:#0b0b1d; color:#eee; overflow-x:hidden; transition: background 0.6s, color 0.6s; }
+.page { min-height:100vh; padding:60px 20px; display:none; flex-direction:column; justify-content:center; align-items:center; text-align:center; opacity:0; transform:translateY(30px); transition: opacity 0.8s, transform 0.8s; }
+.page.active { display:flex; opacity:1; transform:translateY(0); }
+h1,h2 { font-weight:600; font-size:2rem; margin-bottom:25px; line-height:1.3; }
+p { font-size:1rem; line-height:1.9; max-width:95%; margin:20px auto; }
+button { margin-top:30px; padding:14px 28px; border-radius:25px; border:none; font-size:1rem; background:#ffb3c6; color:#5a2a3c; cursor:pointer; box-shadow:0 8px 20px rgba(255,179,198,0.5); animation:breathe 3s infinite; width:80%; max-width:300px; }
+@keyframes breathe {0%{transform:scale(1);}50%{transform:scale(1.05);}100%{transform:scale(1);}}
+.glow { color:#ff6f91; text-shadow:0 0 14px rgba(255,111,145,0.9); animation:glowPulse 2.5s infinite; }
+@keyframes glowPulse {0%{text-shadow:0 0 6px rgba(255,111,145,0.5);}50%{text-shadow:0 0 22px rgba(255,111,145,1);}100%{text-shadow:0 0 6px rgba(255,111,145,0.5);}}
+.floating-name { position:fixed; top:-20px; font-size:16px; animation:fall 10s linear infinite; opacity:0.6;}
+@keyframes fall {0%{transform:translateY(-10px) translateX(0);}50%{transform:translateY(50vh) translateX(20px);}100%{transform:translateY(110vh) translateX(-10px); opacity:0;}}
+.affirmation-msg { position:fixed; bottom:10px; left:50%; transform:translateX(-50%); background:rgba(255,179,198,0.3); padding:12px 20px; border-radius:20px; color:#fff; font-size:0.95rem; cursor:pointer; transition:0.3s; text-align:center;}
+.affirmation-msg:hover { background:rgba(255,179,198,0.5);}
+@media screen and (min-width:600px){
+  h1,h2{font-size:2.5rem;}
+  p{font-size:1.2rem; line-height:2;}
+  button{font-size:1.1rem; padding:16px 36px;}
+  .floating-name{font-size:18px;}
+  .affirmation-msg{font-size:1.1rem; padding:14px 24px;}
+}
+</style>
+</head>
+<body>
+
+<!-- Floating "bacha" names -->
+<script>
+setInterval(()=>{
+  const name=document.createElement("div");
+  name.className="floating-name";
+  name.innerHTML="bacha 🤍";
+  name.style.left=Math.random()*100+"vw";
+  name.style.animationDuration=(6+Math.random()*4)+"s";
+  document.body.appendChild(name);
+  setTimeout(()=>name.remove(),10000);
+},600);
+</script>
+
+<script>
+let current=0;
+function nextPage(){
+  const pages=document.querySelectorAll('.page');
+  pages[current].classList.remove('active');
+  current++;
+  if(current>=pages.length) current=pages.length-1;
+  pages[current].classList.add('active');
+}
+
+function showMessage(text){
+  const div=document.createElement("div");
+  div.className="affirmation-msg";
+  div.innerText=text;
+  document.body.appendChild(div);
+  setTimeout(()=>div.remove(),6000);
+}
+
+function finalButtonMessage(){
+  showMessage("I am always with you my bacha, your bacha, your Vaibhu will fight with everyone for your happiness and for you");
+}
+</script>
+
+<!-- PAGE 1 -->
+<div class="page active">
+<h1>Hey <span class="glow">bbygurl</span> 🤍</h1>
+<p>I’m right here with you, bacha. You don’t need to look strong, you don’t need to pretend, and you don’t need to explain anything. This space exists for you to slow down, breathe, and feel safe. If today felt heavy, if your heart feels tired or quiet, that’s okay. You are allowed to feel that way. Let your shoulders relax, let your breath soften. Imagine someone sitting beside you in silence, not asking questions, just staying. You are noticed. You are held gently. Your feelings matter. Your heart matters. You matter. Take a slow breath in and let it out slowly. Nothing bad can reach you now. You are safe. Sometimes just being alive is hard, and that doesn’t make you weak. It makes you human. And you, bacha, are precious in ways words can’t fully explain 🤍</p>
+<button onclick="nextPage()">next 🧸</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+<h2>Soft Comfort ☁️</h2>
+<p>Some days don’t need fixing, bacha. They just need softness. Let your heart rest, your mind quiet. You don’t have to fix anything. You don’t have to answer anyone. You don’t have to be strong. Every feeling is okay — sadness, tiredness, quiet, even fleeting joys. Let them float without judgment. Imagine a soft blanket around you, warmth spreading gently through your chest. Every breath is enough. Even if today didn’t go as hoped, you are still loved, still enough. No performance required. Just exist. Tears can come. Nothing can happen wrong here. You are held, valued, precious. Every pause you allow is a gift. Breathe slowly. Stay here as long as you need 🤍</p>
+<button onclick="nextPage()">next 🌸</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page">
+<h2>Gentle Affection 🤍</h2>
+<p>Bacha, your gentle presence is quiet magic. You don’t need to be loud. Just being you is enough. The way you care, the way you feel deeply, the way your heart holds so much — all of it matters. Even if the world doesn’t understand, your quiet, tender ways touch hearts. Sometimes you carry more than you show. Even when you feel small, your presence warms the world. If you ever doubt yourself, come back to these words. You are valued by simply being you. No perfection needed. You are already enough, bacha. This space is yours to rest and feel loved 🤍</p>
+<button onclick="nextPage()">next ✨</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page">
+<h2>Dreamy Peace 🌷</h2>
+<p>Imagine a quiet afternoon, bacha. Sunlight spills softly, the world moves slowly, nothing urgent. Imagine sitting comfortably, wrapped in warmth, your breath rising and falling naturally. This feeling is peace — gentle, soft, patient. Even if the day was heavy, even if your heart aches, peace can sit beside you. Let your thoughts drift like clouds. You don’t need to control them. You are safe. Nothing can hurt you here. Hold onto this softness. You are okay. You are precious. You are loved. Just exist and let calm wash over you 🤍</p>
+<button onclick="nextPage()">next 🫶</button>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page">
+<h2>Soft Hug 🧸</h2>
+<p>This is your quiet hug, bacha. No words needed. No explanations. Just warmth. Imagine a hug wrapping your chest and shoulders softly, melting a little heaviness. This hug doesn’t fix anything. It reminds you that you are cared for, that you are thought of, that your heart matters. You are not alone. You are loved. Whenever things feel too much, this hug is waiting for you again. Always 🤍</p>
+<button onclick="nextPage()">next 🤍</button>
+</div>
+
+<!-- PAGE 6 -->
+<div class="page">
+<h2>My Promise 🌙</h2>
+<p>Bacha, life won’t always be gentle. Some days will hurt. Some people will misunderstand you. Some moments will test you. But hear this clearly: you will never face it alone. There is someone who chooses you. Someone who stands with you when things are calm and fiercely when things are not. Someone who cares about your happiness more than arguments, more than ego, more than the world’s noise. You don’t have to fight alone. You don’t have to protect yourself alone. And that someone is me — your bacha, your Vaibhu. Always 🤍</p>
+<button onclick="finalButtonMessage()">I am always with you, my bacha 💖</button>
+</div>
+
+</body>
+</html>
